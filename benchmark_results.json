@@ -1,0 +1,270 @@
+{
+  "timestamp": "2026-06-03T12:31:12",
+  "stack": "Groq + HuggingFace (free)",
+  "llm_model": "llama-3.3-70b-versatile",
+  "embed_model": "nomic-ai/nomic-embed-text-v1",
+  "ingest_stats": {
+    "naive": {
+      "pipeline": "naive",
+      "num_chunks": 16,
+      "embed_model": "all-MiniLM-L6-v2",
+      "embed_dims": 384,
+      "embed_cost_usd": 0.0,
+      "embed_time_s": 0.76
+    },
+    "optimised": {
+      "pipeline": "optimised",
+      "num_parents": 13,
+      "num_children": 52,
+      "embed_model": "nomic-ai/nomic-embed-text-v1",
+      "embed_dims": 768,
+      "embed_cost_usd": 0.0,
+      "embed_time_s": 7.57,
+      "ctx_cost_usd": 0.0,
+      "total_index_cost": 0.0,
+      "raptor_levels": [
+        52,
+        11,
+        3
+      ],
+      "raptor_calls": 14
+    }
+  },
+  "results": [
+    {
+      "id": "q1",
+      "question": "What is the main contribution of this paper?",
+      "type": "global",
+      "naive": {
+        "answer": "The main contribution of this paper is the introduction of the Transformer model, which is the first sequence transduction model to rely entirely on self-attention mechanisms, eliminating the need for recurrent neural networks (RNNs) and convolutional neural networks (CNNs) in encoder-decoder architectures.",
+        "retrieve": {
+          "latency_s": 0.684,
+          "chunks_retrieved": 10
+        },
+        "generate": {
+          "latency_s": 1.222,
+          "input_tokens": 3084,
+          "output_tokens": 59,
+          "chunks_to_llm": 10,
+          "cost_usd": 0.0
+        },
+        "judge": {
+          "quality": 9,
+          "retrieval": 8,
+          "reason": "The answer accurately describes the Transformer model's novelty but lacks specific details from the paper."
+        },
+        "total_latency": 1.91
+      },
+      "optimised": {
+        "answer": "The main contribution of the \"Attention Is All You Need\" paper is the proposal of a new simple network architecture, the Transformer, which is based solely on attention mechanisms and outperforms traditional recurrent neural networks in quality and efficiency, achieving state-of-the-art results in machine translation tasks.",
+        "retrieve": {
+          "latency_s": 2.582,
+          "chunks_retrieved": 60,
+          "chunks_after_rerank": 5
+        },
+        "generate": {
+          "latency_s": 0.572,
+          "input_tokens": 792,
+          "output_tokens": 58,
+          "chunks_to_llm": 5,
+          "cached_tokens": 300,
+          "cost_usd": 0.0
+        },
+        "judge": {
+          "quality": 9,
+          "retrieval": 8,
+          "reason": "The answer accurately describes the paper's main contribution but lacks specific details from the context."
+        },
+        "total_latency": 3.15
+      }
+    },
+    {
+      "id": "q2",
+      "question": "What methodology or approach does this paper use?",
+      "type": "section",
+      "naive": {
+        "answer": "The paper uses a methodology based on attention mechanisms, specifically the Transformer model, which relies solely on self-attention mechanisms to process input sequences. The model uses multi-head attention, scaled dot-product attention, and positional encoding to handle sequential data. The approach is compared to traditional recurrent neural networks (RNNs) and convolutional neural networks (CNNs) in terms of computational complexity, parallelizability, and ability to learn long-range dependencies.",
+        "retrieve": {
+          "latency_s": 0.089,
+          "chunks_retrieved": 10
+        },
+        "generate": {
+          "latency_s": 8.198,
+          "input_tokens": 3084,
+          "output_tokens": 90,
+          "chunks_to_llm": 10,
+          "cost_usd": 0.0
+        },
+        "judge": {
+          "quality": 9,
+          "retrieval": 8,
+          "reason": "The answer accurately describes the methodology but lacks specific details from the paper."
+        },
+        "total_latency": 8.29
+      },
+      "optimised": {
+        "answer": "The paper uses a novel approach to sequence modeling and machine translation called the Transformer model, which is based solely on attention mechanisms. Specifically, it utilizes self-attention, multi-head attention, and an encoder-decoder structure, along with techniques such as learned embeddings, positional encoding, and position-wise feed-forward networks. The key methodology employed is the Scaled Dot-Product Attention function, which computes weights by taking the dot product of the query with keys, and multi-head attention, which allows the model to jointly attend to information from different representation subspaces.",
+        "retrieve": {
+          "latency_s": 1.673,
+          "chunks_retrieved": 58,
+          "chunks_after_rerank": 5
+        },
+        "generate": {
+          "latency_s": 3.753,
+          "input_tokens": 757,
+          "output_tokens": 111,
+          "chunks_to_llm": 5,
+          "cached_tokens": 300,
+          "cost_usd": 0.0
+        },
+        "judge": {
+          "quality": 9,
+          "retrieval": 8,
+          "reason": "The answer accurately describes the Transformer model's methodology but could be more concise."
+        },
+        "total_latency": 5.43
+      }
+    },
+    {
+      "id": "q3",
+      "question": "What were the main results or findings?",
+      "type": "specific",
+      "naive": {
+        "answer": "The main results or findings were that the Transformer model, which is based solely on attention mechanisms, achieved state-of-the-art results in machine translation tasks, specifically in English-to-German and English-to-French translation. The model outperformed previous models, including ensembles, and achieved a BLEU score of 28.4 on the WMT 2014 English-to-German translation task and 41.8 on the WMT 2014 English-to-French translation task. The model also generalized well to other tasks, such as English constituency parsing, and achieved competitive results in this area. Additionally, the model was found to be more parallelizable and required significantly less time to train than previous models.",
+        "retrieve": {
+          "latency_s": 0.089,
+          "chunks_retrieved": 10
+        },
+        "generate": {
+          "latency_s": 31.502,
+          "input_tokens": 3083,
+          "output_tokens": 144,
+          "chunks_to_llm": 10,
+          "cost_usd": 0.0
+        },
+        "judge": {
+          "quality": 9,
+          "retrieval": 8,
+          "reason": "The answer provides specific results and metrics but lacks direct reference to the retrieved context."
+        },
+        "total_latency": 31.59
+      },
+      "optimised": {
+        "answer": "The main results or findings were that the Transformer model achieved state-of-the-art results in various tasks, including machine translation and English constituency parsing. The model's performance was sensitive to parameters such as attention heads, key size, learning rates, and beam size. It outperformed other models, especially in small-data regimes, and achieved significant improvements over previous models, with a BLEU score of 28.4 on the English-to-German task. The model's attention mechanism and ability to handle multiple tasks contributed to its success.",
+        "retrieve": {
+          "latency_s": 2.277,
+          "chunks_retrieved": 60,
+          "chunks_after_rerank": 5
+        },
+        "generate": {
+          "latency_s": 1.778,
+          "input_tokens": 716,
+          "output_tokens": 107,
+          "chunks_to_llm": 5,
+          "cached_tokens": 300,
+          "cost_usd": 0.0
+        },
+        "judge": {
+          "quality": 8,
+          "retrieval": 9,
+          "reason": "The answer provides specific results and metrics."
+        },
+        "total_latency": 4.05
+      }
+    },
+    {
+      "id": "q4",
+      "question": "What are the limitations of this work?",
+      "type": "specific",
+      "naive": {
+        "answer": "The context does not explicitly mention the limitations of the work. However, it can be inferred that the model may have limitations in handling very long sequences, as the self-attention mechanism can be computationally expensive and may not be able to capture long-range dependencies efficiently. Additionally, the model may not be able to generalize well to tasks that require a strong understanding of the sequential nature of the input data, as it relies entirely on self-attention mechanisms and does not use recurrence or convolution. \n\nMoreover, the work mentions that \"We plan to investigate this approach further in future work\" when discussing restricting self-attention to considering only a neighborhood of size r in the input sequence, which implies that there are potential limitations or areas for improvement that the authors are aware of and plan to address in future research.",
+        "retrieve": {
+          "latency_s": 0.052,
+          "chunks_retrieved": 10
+        },
+        "generate": {
+          "latency_s": 27.783,
+          "input_tokens": 3083,
+          "output_tokens": 161,
+          "chunks_to_llm": 10,
+          "cost_usd": 0.0
+        },
+        "judge": {
+          "quality": 8,
+          "retrieval": 6,
+          "reason": "The answer provides some relevant limitations but lacks direct context from the question."
+        },
+        "total_latency": 27.84
+      },
+      "optimised": {
+        "answer": "The context does not explicitly state the limitations of \"this work\". However, it discusses the limitations of traditional sequence modeling, sequential computation, and recurrent neural networks, which include:\n\n1. Memory constraints that limit batching across examples, especially at longer sequence lengths.\n2. The fundamental constraint of sequential computation, which precludes parallelization within training.\n3. The difficulty of learning dependencies between distant positions in input or output sequences using convolutional neural networks.\n\nThese limitations are addressed by the proposed Transformer model, which uses self-attention mechanisms to draw global dependencies between input and output sequences, allowing for more parallelization and improved model performance.",
+        "retrieve": {
+          "latency_s": 1.76,
+          "chunks_retrieved": 57,
+          "chunks_after_rerank": 5
+        },
+        "generate": {
+          "latency_s": 4.072,
+          "input_tokens": 824,
+          "output_tokens": 126,
+          "chunks_to_llm": 5,
+          "cached_tokens": 300,
+          "cost_usd": 0.0
+        },
+        "judge": {
+          "quality": 8,
+          "retrieval": 6,
+          "reason": "The answer acknowledges relevant limitations but does not directly address the question about the work's limitations."
+        },
+        "total_latency": 5.83
+      }
+    },
+    {
+      "id": "q5",
+      "question": "How does this paper compare to prior work?",
+      "type": "global",
+      "naive": {
+        "answer": "This paper presents a new model architecture called the Transformer, which is based entirely on attention mechanisms and replaces traditional recurrent or convolutional layers. The authors compare their model to prior work in the field of machine translation and sequence transduction, and show that the Transformer achieves state-of-the-art results on several benchmark tasks, including WMT 2014 English-to-German and English-to-French translation.\n\nThe paper compares the Transformer to several other models, including recurrent neural networks (RNNs), convolutional neural networks (CNNs), and other attention-based models. The authors argue that the Transformer has several advantages over these models, including:\n\n* The ability to handle long-range dependencies more effectively, due to the use of self-attention mechanisms that allow the model to attend to all positions in the input sequence simultaneously.\n* The ability to parallelize computation more easily, since the self-attention mechanisms can be computed independently for each position in the input sequence.\n* The ability to learn more complex and nuanced representations of the input data, due to the use of multi-head attention mechanisms that allow the model to jointly attend to information from different representation subspaces at different positions.\n\nThe authors also compare the Transformer to other models in terms of computational complexity and training time, and show that the Transformer can be trained significantly faster than other models, while still achieving state-of-the-art results.\n\nOverall, the paper presents a significant advance in the field of machine translation and sequence transduction, and demonstrates the effectiveness of the Transformer model architecture for these tasks.",
+        "retrieve": {
+          "latency_s": 0.047,
+          "chunks_retrieved": 10
+        },
+        "generate": {
+          "latency_s": 30.415,
+          "input_tokens": 3084,
+          "output_tokens": 306,
+          "chunks_to_llm": 10,
+          "cost_usd": 0.0
+        },
+        "judge": {
+          "quality": 9,
+          "retrieval": 8,
+          "reason": "The answer provides a thorough comparison to prior work but lacks specific details from the expected context."
+        },
+        "total_latency": 30.46
+      },
+      "optimised": {
+        "answer": "This paper proposes a new network architecture called the Transformer, which is compared to prior work in sequence transduction models. The Transformer achieves better BLEU scores than previous state-of-the-art models, such as ByteNet, Deep-Att + PosUnk, and GNMT + RL, on the English-to-German and English-to-French newstest2014 tests, and at a fraction of the training cost. The paper also compares self-attention layers to recurrent and convolutional layers, highlighting their computational complexity and parallelization capabilities, and shows that self-attention layers are faster and more parallelizable than recurrent layers when the sequence length is smaller than the representation dimensionality. Overall, the paper presents a new approach that outperforms prior work in sequence transduction tasks.",
+        "retrieve": {
+          "latency_s": 1.886,
+          "chunks_retrieved": 58,
+          "chunks_after_rerank": 5
+        },
+        "generate": {
+          "latency_s": 6.16,
+          "input_tokens": 863,
+          "output_tokens": 157,
+          "chunks_to_llm": 5,
+          "cached_tokens": 300,
+          "cost_usd": 0.0
+        },
+        "judge": {
+          "quality": 9,
+          "retrieval": 8,
+          "reason": "The answer accurately compares the paper to prior work but lacks detailed analysis of related approaches."
+        },
+        "total_latency": 8.05
+      }
+    }
+  ]
+}

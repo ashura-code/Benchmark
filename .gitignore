@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Chroma DB (optional)
+chroma_db/
+
+# Large generated files (optional)
+*.pkl

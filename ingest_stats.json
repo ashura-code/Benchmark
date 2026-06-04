@@ -1,0 +1,27 @@
+{
+  "naive": {
+    "pipeline": "naive",
+    "num_chunks": 16,
+    "embed_model": "all-MiniLM-L6-v2",
+    "embed_dims": 384,
+    "embed_cost_usd": 0.0,
+    "embed_time_s": 0.76
+  },
+  "optimised": {
+    "pipeline": "optimised",
+    "num_parents": 13,
+    "num_children": 52,
+    "embed_model": "nomic-ai/nomic-embed-text-v1",
+    "embed_dims": 768,
+    "embed_cost_usd": 0.0,
+    "embed_time_s": 7.57,
+    "ctx_cost_usd": 0.0,
+    "total_index_cost": 0.0,
+    "raptor_levels": [
+      52,
+      11,
+      3
+    ],
+    "raptor_calls": 14
+  }
+}
